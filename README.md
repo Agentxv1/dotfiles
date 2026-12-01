@@ -1,2 +1,3 @@
 # dotfiles
 my own dotfiles for sway
+I don't usually do this but here we are...
